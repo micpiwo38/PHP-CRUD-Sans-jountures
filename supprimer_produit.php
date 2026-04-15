@@ -28,8 +28,8 @@
         //Si ca marche => on appel un alert javascript + une redirection PHP
         ?>
         <script>
-            alert("Confirmer la supression du produit : <?= $id_produit ?>");
-            window.location.href = 'http://localhost/test_php/index.php'; // Redirection JS
+            confirm("Confirmer la supression du produit : <?= $id_produit ?>");
+            window.location.href = 'http://localhost/crud_base_php/index.php'; // Redirection JS
         </script>
         <?php
         $query->execute();
